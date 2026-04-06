@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kraje ČR a okresní města</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        line-height: 1.5;
+        background: linear-gradient(180deg, #f0f6ff 0%, #ffffff 100%);
+        color: #1f2a37;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 2.5rem auto;
+        padding: 0 1.25rem;
+      }
+
+      h1 {
+        margin-bottom: 0.25rem;
+        color: #123a7d;
+      }
+
+      p {
+        margin-top: 0;
+        color: #4b5563;
+      }
+
+      .kraj-list {
+        display: grid;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+      }
+
+      details {
+        background: #ffffff;
+        border: 1px solid #d5e2ff;
+        border-radius: 10px;
+        box-shadow: 0 3px 12px rgba(18, 58, 125, 0.08);
+        overflow: hidden;
+      }
+
+      summary {
+        cursor: pointer;
+        padding: 0.9rem 1rem;
+        font-weight: 700;
+        color: #123a7d;
+        background: #eef4ff;
+      }
+
+      details[open] summary {
+        border-bottom: 1px solid #d5e2ff;
+      }
+
+      .okresy {
+        margin: 0;
+        padding: 0.85rem 1.5rem 1rem 2.25rem;
+      }
+
+      .okresy li {
+        margin: 0.25rem 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <h1>Seznam krajů ČR</h1>
+      <p>Klikni na kraj pro zobrazení příslušných okresních měst.</p>
+
+      <section class="kraj-list">
+        <details>
+          <summary>Hlavní město Praha</summary>
+          <ul class="okresy">
+            <li>Praha</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Středočeský kraj</summary>
+          <ul class="okresy">
+            <li>Benešov</li>
+            <li>Beroun</li>
+            <li>Kladno</li>
+            <li>Kolín</li>
+            <li>Kutná Hora</li>
+            <li>Mělník</li>
+            <li>Mladá Boleslav</li>
+            <li>Nymburk</li>
+            <li>Praha-východ</li>
+            <li>Praha-západ</li>
+            <li>Příbram</li>
+            <li>Rakovník</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Jihočeský kraj</summary>
+          <ul class="okresy">
+            <li>České Budějovice</li>
+            <li>Český Krumlov</li>
+            <li>Jindřichův Hradec</li>
+            <li>Písek</li>
+            <li>Prachatice</li>
+            <li>Strakonice</li>
+            <li>Tábor</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Plzeňský kraj</summary>
+          <ul class="okresy">
+            <li>Domažlice</li>
+            <li>Klatovy</li>
+            <li>Plzeň-město</li>
+            <li>Plzeň-jih</li>
+            <li>Plzeň-sever</li>
+            <li>Rokycany</li>
+            <li>Tachov</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Karlovarský kraj</summary>
+          <ul class="okresy">
+            <li>Cheb</li>
+            <li>Karlovy Vary</li>
+            <li>Sokolov</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Ústecký kraj</summary>
+          <ul class="okresy">
+            <li>Děčín</li>
+            <li>Chomutov</li>
+            <li>Litoměřice</li>
+            <li>Louny</li>
+            <li>Most</li>
+            <li>Teplice</li>
+            <li>Ústí nad Labem</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Liberecký kraj</summary>
+          <ul class="okresy">
+            <li>Česká Lípa</li>
+            <li>Jablonec nad Nisou</li>
+            <li>Liberec</li>
+            <li>Semily</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Královéhradecký kraj</summary>
+          <ul class="okresy">
+            <li>Hradec Králové</li>
+            <li>Jičín</li>
+            <li>Náchod</li>
+            <li>Rychnov nad Kněžnou</li>
+            <li>Trutnov</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Pardubický kraj</summary>
+          <ul class="okresy">
+            <li>Chrudim</li>
+            <li>Pardubice</li>
+            <li>Svitavy</li>
+            <li>Ústí nad Orlicí</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Kraj Vysočina</summary>
+          <ul class="okresy">
+            <li>Havlíčkův Brod</li>
+            <li>Jihlava</li>
+            <li>Pelhřimov</li>
+            <li>Třebíč</li>
+            <li>Žďár nad Sázavou</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Jihomoravský kraj</summary>
+          <ul class="okresy">
+            <li>Blansko</li>
+            <li>Brno-město</li>
+            <li>Brno-venkov</li>
+            <li>Břeclav</li>
+            <li>Hodonín</li>
+            <li>Vyškov</li>
+            <li>Znojmo</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Olomoucký kraj</summary>
+          <ul class="okresy">
+            <li>Jeseník</li>
+            <li>Olomouc</li>
+            <li>Prostějov</li>
+            <li>Přerov</li>
+            <li>Šumperk</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Zlínský kraj</summary>
+          <ul class="okresy">
+            <li>Kroměříž</li>
+            <li>Uherské Hradiště</li>
+            <li>Vsetín</li>
+            <li>Zlín</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Moravskoslezský kraj</summary>
+          <ul class="okresy">
+            <li>Bruntál</li>
+            <li>Frýdek-Místek</li>
+            <li>Karviná</li>
+            <li>Nový Jičín</li>
+            <li>Opava</li>
+            <li>Ostrava-město</li>
+          </ul>
+        </details>
+      </section>
+    </main>
+  </body>
+</html>
